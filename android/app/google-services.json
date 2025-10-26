@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "460178921905",
+    "project_id": "donation-702a5",
+    "storage_bucket": "donation-702a5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:460178921905:android:af821e0c7f148d17238590",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAO6d_fKaFnz98uY5lfNkCA1VAxtxGkMxg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
